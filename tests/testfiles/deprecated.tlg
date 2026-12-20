@@ -26,12 +26,12 @@ Class ustcthesis Warning: The "\ensupervisor" command is no longer required and 
 Class ustcthesis Warning: The "\copyrightpage" command is deprecated since ....-..-...
 (ustcthesis)              Use "\declarationoforiginality" instead.
 Package fontspec Info: 
-(fontspec)             Font family 'FandolHei(0)' created for font 'FandolHei' with options [Extension={.otf},UprightFont={*-Regular},BoldFont={*-Bold}].
+(fontspec)             Font family 'YinshuiHei(0)' created for font 'YinshuiHei' with options [Extension={.ttf},UprightFont={*-Regular},BoldFont={*-Bold}].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS series/shapes:
 (fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[FandolHei-Regular.otf]/OT:language=dflt;"
-(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[FandolHei-Bold.otf]/OT:language=dflt;"
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[YinshuiHei-Regular.ttf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[YinshuiHei-Bold.ttf]/OT:script=latn;language=dflt;"
 LaTeX Font Info:    Font shape `TU/XITSMath-Regular(1)/m/n' will be
 (Font)              scaled to size 9.03375pt on input line ....
 LaTeX Font Info:    Font shape `TU/XITSMath-Regular(1)/m/n' will be

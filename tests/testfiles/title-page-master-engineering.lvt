@@ -1,5 +1,5 @@
 \input{regression-test}
-\documentclass[degree=master, degree-type=engineering, fontset=fandol]{ustcthesis}
+\documentclass[degree=master, degree-type=engineering, fontset=yinshui]{ustcthesis}
 
 \input{info}
 

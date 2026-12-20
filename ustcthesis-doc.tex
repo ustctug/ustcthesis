@@ -353,7 +353,7 @@ Windows 用户可能无法使用GNU make，使用 |latexmk| 也是一个比较�
 \begin{latex}
   \documentclass[fontset=windows]{ustcthesis}
 \end{latex}
-允许的选项有 \opt{windows}、\opt{mac}、\opt{ubuntu} 和 \opt{fandol}，
+允许的选项有 \opt{windows}、\opt{mac}、\opt{ubuntu} 和 \opt{yinshui}，
 具体使用的字体见表~\ref{tab:fontset}。
 用户也可以设置为 \opt{none} 并自行配置字体。
 
@@ -361,15 +361,16 @@ Windows 用户可能无法使用GNU make，使用 |latexmk| 也是一个比较�
   \centering
   \caption{模板预设的字体}
   \label{tab:fontset}
+  \setlength{\tabcolsep}{5pt}
   \begin{tabular}{cccc}
     \toprule
-    \opt{windows} & \opt{mac}    & \opt{ubuntu} & \opt{fandol} \\
+    \opt{windows} & \opt{mac}    & \opt{ubuntu} & \opt{yinshui} \\
     \midrule
     Times New Roman  & Times New Roman & TeX Gyre Termes & TeX Gyre Termes \\
     Arial            & Arial           & TeX Gyre Heros  & TeX Gyre Heros  \\
     Courier          & Menlo           & TeX Gyre Cursor & TeX Gyre Cursor \\
-    中易宋体         & 华文宋体        & 思源宋体        & Fandol 宋体     \\
-    中易黑体         & 华文黑体        & 思源黑体        & Fandol 黑体     \\
+    中易宋体         & 华文宋体        & 思源宋体        & 饮水宋体        \\
+    中易黑体         & 华文黑体        & 思源黑体        & 饮水黑体        \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -378,8 +379,7 @@ Windows 用户可能无法使用GNU make，使用 |latexmk| 也是一个比较�
 \begin{enumerate}
   \item 在其他平台上配置的 TeX Gyre 系列字体，虽然在风格上比较接近 Times 和 Arial，
     但是与学校官方的 Word 模板字体不完全一致；
-  \item Fandol 字库的字形较少，常常出现缺字的情况；
-  \item 华文字库和 Fandol 字库虽然不违反学校的要求，
+  \item 在非 Windows 平台上编译时，中文字体虽然不违反学校的要求，
     但是其字形跟中易字库有所差别，可能被审查老师认为格式不符合要求。
 \end{enumerate}
 

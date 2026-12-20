@@ -1,5 +1,5 @@
 \input{regression-test}
-\documentclass[degree=bachelor, fontset=fandol]{ustcthesis}
+\documentclass[degree=bachelor, fontset=yinshui]{ustcthesis}
 
 % 在导言区（而不是类选项中）修改主要语言，章节名称和编号样式也应随之改变。
 \ustcsetup{language=english}

@@ -3,12 +3,12 @@ Don't change this file in any respect.
 File: figures/ustc-name-stxingkai.pdf Graphic file (type pdf)
 <use figures/ustc-name-stxingkai.pdf>
 Package fontspec Info: 
-(fontspec)             Font family 'FandolHei(0)' created for font 'FandolHei' with options [Extension={.otf},UprightFont={*-Regular},BoldFont={*-Bold}].
+(fontspec)             Font family 'YinshuiHei(0)' created for font 'YinshuiHei' with options [Extension={.ttf},UprightFont={*-Regular},BoldFont={*-Bold}].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS series/shapes:
 (fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[FandolHei-Regular.otf]/OT:language=dflt;"
-(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[FandolHei-Bold.otf]/OT:language=dflt;"
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[YinshuiHei-Regular.ttf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[YinshuiHei-Bold.ttf]/OT:script=latn;language=dflt;"
 File: figures/ustc-logo.pdf Graphic file (type pdf)
 <use figures/ustc-logo.pdf>
 LaTeX Font Info:    Font shape `TU/XITSMath-Regular(1)/m/n' will be
@@ -57,7 +57,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 15.6491
 ..\glue(\lineskip) 0.0
-..\vbox(700.50723+0.0)x417.11752, glue set 37.4622fil
+..\vbox(700.50723+0.0)x417.11752, glue set 43.0264fil
 ...\write-{}
 ...\write-{}
 ...\glue(\topskip) 12.0
@@ -90,21 +90,21 @@ Completed box being shipped out [1]
 ...\glue 0.803
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 29.11678
-...\hbox(43.95622+10.06157)x417.11752, glue set 24.3707fil
+...\glue(\baselineskip) 25.46313
+...\hbox(47.60986+4.49678)x417.11752, glue set 24.3707fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\TU/FandolHei(0)/m/n/56.20999 本
+....\TU/YinshuiHei(0)/m/n/56.20999 本
 ....\glue 6.22324
-....\TU/FandolHei(0)/m/n/56.20999 科
+....\TU/YinshuiHei(0)/m/n/56.20999 科
 ....\glue 6.22324
-....\TU/FandolHei(0)/m/n/56.20999 毕
+....\TU/YinshuiHei(0)/m/n/56.20999 毕
 ....\glue 6.22324
-....\TU/FandolHei(0)/m/n/56.20999 业
+....\TU/YinshuiHei(0)/m/n/56.20999 业
 ....\glue 6.22324
-....\TU/FandolHei(0)/m/n/56.20999 论
+....\TU/YinshuiHei(0)/m/n/56.20999 论
 ....\glue 6.22324
-....\TU/FandolHei(0)/m/n/56.20999 文
+....\TU/YinshuiHei(0)/m/n/56.20999 文
 ....\kern -0.00017
 ....\kern 0.00017
 ....\penalty 10000
@@ -139,26 +139,26 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(20.09506+95.33618)x417.11752
+...\hbox(22.44385+92.9874)x417.11752
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\vbox(20.09506+95.33618)x417.11752, glue set 43.95023fil
-.....\hbox(20.09506+4.41046)x417.11752, glue set 117.21756fil
+....\vbox(22.44385+92.9874)x417.11752, glue set 43.63704fil
+.....\hbox(22.44385+2.37486)x417.11752, glue set 117.21756fil
 ......\glue(\leftskip) 0.0 plus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-......\TU/FandolHei(0)/b/n/26.09749 论
+......\TU/YinshuiHei(0)/b/n/26.09749 论
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 文
+......\TU/YinshuiHei(0)/b/n/26.09749 文
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 题
+......\TU/YinshuiHei(0)/b/n/26.09749 题
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 目
+......\TU/YinshuiHei(0)/b/n/26.09749 目
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 第
+......\TU/YinshuiHei(0)/b/n/26.09749 第
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 一
+......\TU/YinshuiHei(0)/b/n/26.09749 一
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 行
+......\TU/YinshuiHei(0)/b/n/26.09749 行
 ......\kern -0.00017
 ......\kern 0.00017
 ......\penalty 10000
@@ -167,23 +167,23 @@ Completed box being shipped out [1]
 .....\glue 0.0
 .....\glue(\parskip) 0.0
 .....\glue(\parskip) 0.0
-.....\glue(\baselineskip) 22.46997
-.....\hbox(20.09506+4.41046)x417.11752, glue set 117.21756fil
+.....\glue(\baselineskip) 22.15678
+.....\hbox(22.44385+2.37486)x417.11752, glue set 117.21756fil
 ......\glue(\leftskip) 0.0 plus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-......\TU/FandolHei(0)/b/n/26.09749 论
+......\TU/YinshuiHei(0)/b/n/26.09749 论
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 文
+......\TU/YinshuiHei(0)/b/n/26.09749 文
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 题
+......\TU/YinshuiHei(0)/b/n/26.09749 题
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 目
+......\TU/YinshuiHei(0)/b/n/26.09749 目
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 第
+......\TU/YinshuiHei(0)/b/n/26.09749 第
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 二
+......\TU/YinshuiHei(0)/b/n/26.09749 二
 ......\glue 0.0 plus 3.98097
-......\TU/FandolHei(0)/b/n/26.09749 行
+......\TU/YinshuiHei(0)/b/n/26.09749 行
 ......\kern -0.00017
 ......\kern 0.00017
 ......\penalty 10000
@@ -207,21 +207,21 @@ Completed box being shipped out [1]
 .......\hbox(22.2731+9.54575)x90.3375
 ........\rule(22.2731+9.54575)x0.0
 ........\glue 0.0
-........\vbox(12.70346+9.54575)x90.3375
-.........\hbox(12.70346+9.54575)x90.3375, glue set 21.40799fil
+........\vbox(13.53857+9.54575)x90.3375
+.........\hbox(13.53857+9.54575)x90.3375, glue set 20.86194fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolHei(0)/m/n/16.06 作
+..........\TU/YinshuiHei(0)/m/n/16.06 作
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 者
+..........\TU/YinshuiHei(0)/m/n/16.06 者
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 姓
+..........\TU/YinshuiHei(0)/m/n/16.06 姓
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 名
+..........\TU/YinshuiHei(0)/m/n/16.06 名
 ..........\penalty 10000
-..........\TU/FandolHei(0)/m/n/16.06 ：
-..........\rule(0.0+0.0)x-11.37048
-..........\kern 0.00069
-..........\kern -0.00069
+..........\TU/YinshuiHei(0)/m/n/16.06 ：
+..........\rule(0.0+0.0)x-10.82443
+..........\kern 0.00066
+..........\kern -0.00066
 ..........\kern -0.99649
 ..........\kern 0.99649
 ..........\penalty 10000
@@ -236,13 +236,13 @@ Completed box being shipped out [1]
 ........\glue 0.0
 ........\glue 0.0 plus 1.0fil
 ........\glue 0.00002
-........\hbox(12.045+2.6017)x238.89249, glue set 95.35625fil
+........\hbox(13.26556+1.3972)x238.89249, glue set 95.35625fil
 .........\glue 0.0 plus 1.0fil minus 1.0fil
-.........\TU/FandolHei(0)/m/n/16.06 王
+.........\TU/YinshuiHei(0)/m/n/16.06 王
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 小
+.........\TU/YinshuiHei(0)/m/n/16.06 小
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 明
+.........\TU/YinshuiHei(0)/m/n/16.06 明
 .........\kern -0.00017
 .........\kern 0.00017
 .........\glue 0.0 plus 1.0fil minus 1.0fil
@@ -267,19 +267,19 @@ Completed box being shipped out [1]
 .......\hbox(22.2731+9.54575)x90.3375
 ........\rule(22.2731+9.54575)x0.0
 ........\glue 0.0
-........\vbox(12.38226+9.54575)x90.3375
-.........\hbox(12.38226+9.54575)x90.3375, glue set 21.40799fil
+........\vbox(13.63493+9.54575)x90.3375
+.........\hbox(13.63493+9.54575)x90.3375, glue set 20.86194fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolHei(0)/m/n/16.06 学
+..........\TU/YinshuiHei(0)/m/n/16.06 学
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\glue 32.12
-..........\TU/FandolHei(0)/m/n/16.06 号
+..........\TU/YinshuiHei(0)/m/n/16.06 号
 ..........\penalty 10000
-..........\TU/FandolHei(0)/m/n/16.06 ：
-..........\rule(0.0+0.0)x-11.37048
-..........\kern 0.00069
-..........\kern -0.00069
+..........\TU/YinshuiHei(0)/m/n/16.06 ：
+..........\rule(0.0+0.0)x-10.82443
+..........\kern 0.00066
+..........\kern -0.00066
 ..........\kern -0.99649
 ..........\kern 0.99649
 ..........\penalty 10000
@@ -321,19 +321,19 @@ Completed box being shipped out [1]
 .......\hbox(22.2731+9.54575)x90.3375
 ........\rule(22.2731+9.54575)x0.0
 ........\glue 0.0
-........\vbox(12.5268+9.54575)x90.3375
-.........\hbox(12.5268+9.54575)x90.3375, glue set 21.40799fil
+........\vbox(13.52252+9.54575)x90.3375
+.........\hbox(13.52252+9.54575)x90.3375, glue set 20.86194fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolHei(0)/m/n/16.06 专
+..........\TU/YinshuiHei(0)/m/n/16.06 专
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\glue 32.12
-..........\TU/FandolHei(0)/m/n/16.06 业
+..........\TU/YinshuiHei(0)/m/n/16.06 业
 ..........\penalty 10000
-..........\TU/FandolHei(0)/m/n/16.06 ：
-..........\rule(0.0+0.0)x-11.37048
-..........\kern 0.00069
-..........\kern -0.00069
+..........\TU/YinshuiHei(0)/m/n/16.06 ：
+..........\rule(0.0+0.0)x-10.82443
+..........\kern 0.00066
+..........\kern -0.00066
 ..........\kern -0.99649
 ..........\kern 0.99649
 ..........\penalty 10000
@@ -348,21 +348,21 @@ Completed box being shipped out [1]
 ........\glue 0.0
 ........\glue 0.0 plus 1.0fil
 ........\glue 0.00002
-........\hbox(12.4465+2.93896)x238.89249, glue set 63.23625fil
+........\hbox(13.63493+1.3972)x238.89249, glue set 63.23625fil
 .........\glue 0.0 plus 1.0fil minus 1.0fil
-.........\TU/FandolHei(0)/m/n/16.06 数
+.........\TU/YinshuiHei(0)/m/n/16.06 数
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 学
+.........\TU/YinshuiHei(0)/m/n/16.06 学
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 与
+.........\TU/YinshuiHei(0)/m/n/16.06 与
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 应
+.........\TU/YinshuiHei(0)/m/n/16.06 应
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 用
+.........\TU/YinshuiHei(0)/m/n/16.06 用
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 数
+.........\TU/YinshuiHei(0)/m/n/16.06 数
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 学
+.........\TU/YinshuiHei(0)/m/n/16.06 学
 .........\kern -0.00017
 .........\kern 0.00017
 .........\glue 0.0 plus 1.0fil minus 1.0fil
@@ -387,19 +387,19 @@ Completed box being shipped out [1]
 .......\hbox(22.2731+9.54575)x90.3375
 ........\rule(22.2731+9.54575)x0.0
 ........\glue 0.0
-........\vbox(12.25378+9.54575)x90.3375
-.........\hbox(12.25378+9.54575)x90.3375, glue set 21.40799fil
+........\vbox(13.47433+9.54575)x90.3375
+.........\hbox(13.47433+9.54575)x90.3375, glue set 20.86194fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolHei(0)/m/n/16.06 导
+..........\TU/YinshuiHei(0)/m/n/16.06 导
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\glue 32.12
-..........\TU/FandolHei(0)/m/n/16.06 师
+..........\TU/YinshuiHei(0)/m/n/16.06 师
 ..........\penalty 10000
-..........\TU/FandolHei(0)/m/n/16.06 ：
-..........\rule(0.0+0.0)x-11.37048
-..........\kern 0.00069
-..........\kern -0.00069
+..........\TU/YinshuiHei(0)/m/n/16.06 ：
+..........\rule(0.0+0.0)x-10.82443
+..........\kern 0.00066
+..........\kern -0.00066
 ..........\kern -0.99649
 ..........\kern 0.99649
 ..........\penalty 10000
@@ -414,18 +414,18 @@ Completed box being shipped out [1]
 ........\glue 0.0
 ........\glue 0.0 plus 1.0fil
 ........\glue 0.00002
-........\hbox(12.59103+2.7623)x238.89249, glue set 85.31876fil
+........\hbox(13.52252+1.34903)x238.89249, glue set 85.31876fil
 .........\glue 0.0 plus 1.0fil minus 1.0fil
-.........\TU/FandolHei(0)/m/n/16.06 李
+.........\TU/YinshuiHei(0)/m/n/16.06 李
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 华
+.........\TU/YinshuiHei(0)/m/n/16.06 华
 .........\kern -0.00017
 .........\kern 0.00017
 .........\penalty 10000
 .........\glue 4.015 plus 2.00749 minus 1.33833
-.........\TU/FandolHei(0)/m/n/16.06 教
+.........\TU/YinshuiHei(0)/m/n/16.06 教
 .........\glue 0.0 plus 1.37729
-.........\TU/FandolHei(0)/m/n/16.06 授
+.........\TU/YinshuiHei(0)/m/n/16.06 授
 .........\kern -0.00017
 .........\kern 0.00017
 .........\glue 0.0 plus 1.0fil minus 1.0fil
@@ -450,21 +450,21 @@ Completed box being shipped out [1]
 .......\hbox(22.2731+9.54575)x90.3375
 ........\rule(22.2731+9.54575)x0.0
 ........\glue 0.0
-........\vbox(12.54286+9.54575)x90.3375
-.........\hbox(12.54286+9.54575)x90.3375, glue set 21.40799fil
+........\vbox(13.63493+9.54575)x90.3375
+.........\hbox(13.63493+9.54575)x90.3375, glue set 20.86194fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolHei(0)/m/n/16.06 完
+..........\TU/YinshuiHei(0)/m/n/16.06 完
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 成
+..........\TU/YinshuiHei(0)/m/n/16.06 成
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 时
+..........\TU/YinshuiHei(0)/m/n/16.06 时
 ..........\glue 0.0 plus 1.37729
-..........\TU/FandolHei(0)/m/n/16.06 间
+..........\TU/YinshuiHei(0)/m/n/16.06 间
 ..........\penalty 10000
-..........\TU/FandolHei(0)/m/n/16.06 ：
-..........\rule(0.0+0.0)x-11.37048
-..........\kern 0.00069
-..........\kern -0.00069
+..........\TU/YinshuiHei(0)/m/n/16.06 ：
+..........\rule(0.0+0.0)x-10.82443
+..........\kern 0.00066
+..........\kern -0.00066
 ..........\kern -0.99649
 ..........\kern 0.99649
 ..........\penalty 10000
@@ -479,19 +479,19 @@ Completed box being shipped out [1]
 ........\glue 0.0
 ........\glue 0.0 plus 1.0fil
 ........\glue 0.00002
-........\hbox(12.5268+2.79442)x238.89249, glue set 61.22876fil
+........\hbox(13.55464+1.30084)x238.89249, glue set 61.22876fil
 .........\glue 0.0 plus 1.0fil minus 1.0fil
 .........\TU/texgyretermes(0)/m/n/16.06 2023
 .........\glue 4.015 plus 2.00749 minus 1.33833
-.........\TU/FandolHei(0)/m/n/16.06 年
+.........\TU/YinshuiHei(0)/m/n/16.06 年
 .........\glue 4.015 plus 2.00749 minus 1.33833
 .........\TU/texgyretermes(0)/m/n/16.06 5
 .........\glue 4.015 plus 2.00749 minus 1.33833
-.........\TU/FandolHei(0)/m/n/16.06 月
+.........\TU/YinshuiHei(0)/m/n/16.06 月
 .........\glue 4.015 plus 2.00749 minus 1.33833
 .........\TU/texgyretermes(0)/m/n/16.06 1
 .........\glue 4.015 plus 2.00749 minus 1.33833
-.........\TU/FandolHei(0)/m/n/16.06 日
+.........\TU/YinshuiHei(0)/m/n/16.06 日
 .........\kern -0.00017
 .........\kern 0.00017
 .........\glue 0.0 plus 1.0fil minus 1.0fil

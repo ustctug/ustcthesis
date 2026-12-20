@@ -1,5 +1,5 @@
 \input{regression-test.tex}
-\documentclass[fontset=fandol]{ustcthesis}
+\documentclass[fontset=yinshui]{ustcthesis}
 
 \usepackage{algorithm2e}
 

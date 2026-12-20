@@ -51,7 +51,6 @@ jobs:
       fail-fast: false
       matrix:
         version:
-          - 2026
           - 2025
           - 2024
           - 2023

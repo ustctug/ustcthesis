@@ -1,6 +1,6 @@
 \input{regression-test}
 % `math-font` 作为文档类选项传入，测试类选项路径。
-\documentclass[degree=doctor, fontset=fandol, math-font=stix]{ustcthesis}
+\documentclass[degree=doctor, fontset=yinshui, math-font=stix]{ustcthesis}
 
 \ustcsetup{
   font = stix,

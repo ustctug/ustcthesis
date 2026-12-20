@@ -1,6 +1,6 @@
 \input{regression-test}
 
-\documentclass[doctor, fontset=fandol]{ustcthesis}
+\documentclass[doctor, fontset=yinshui]{ustcthesis}
 \START
 
 % Deprecated since 2026-06-09

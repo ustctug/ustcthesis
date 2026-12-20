@@ -1,5 +1,5 @@
 \input{regression-test.tex}
-\documentclass[degree=doctor, fontset=fandol]{ustcthesis}
+\documentclass[degree=doctor, fontset=yinshui]{ustcthesis}
 
 \usepackage{bicaption}
 

@@ -1,12 +1,12 @@
 This is a generated file for the l3build validation system.
 Don't change this file in any respect.
 Package fontspec Info: 
-(fontspec)             Font family 'FandolHei(0)' created for font 'FandolHei' with options [Extension={.otf},UprightFont={*-Regular},BoldFont={*-Bold}].
+(fontspec)             Font family 'YinshuiHei(0)' created for font 'YinshuiHei' with options [Extension={.ttf},UprightFont={*-Regular},BoldFont={*-Bold}].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS series/shapes:
 (fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[FandolHei-Regular.otf]/OT:language=dflt;"
-(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[FandolHei-Bold.otf]/OT:language=dflt;"
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[YinshuiHei-Regular.ttf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[YinshuiHei-Bold.ttf]/OT:script=latn;language=dflt;"
 (package-algorithms.loa)
 \tf@loa=\write...
 Completed box being shipped out [1]
@@ -44,13 +44,13 @@ Completed box being shipped out [1]
 .........\hbox(9.59077+4.11038)x417.11752, glue set 187.48003fil
 ..........\glue(\leftskip) 0.0 plus 1.0fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolSong(0)/m/n/10.53937 算
+..........\TU/YinshuiSong(0)/m/n/10.53937 算
 ..........\glue 0.0 plus 0.44923
-..........\TU/FandolSong(0)/m/n/10.53937 法
+..........\TU/YinshuiSong(0)/m/n/10.53937 法
 ..........\glue 0.0 plus 0.44923
-..........\TU/FandolSong(0)/m/n/10.53937 清
+..........\TU/YinshuiSong(0)/m/n/10.53937 清
 ..........\glue 0.0 plus 0.44923
-..........\TU/FandolSong(0)/m/n/10.53937 单
+..........\TU/YinshuiSong(0)/m/n/10.53937 单
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\rule(9.59077+4.11038)x0.0
@@ -88,16 +88,16 @@ Completed box being shipped out [1]
 ...\glue 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.49573
-...\hbox(12.38226+2.9229)x417.11752, glue set 176.43877fil
+...\glue(\baselineskip) 7.3073
+...\hbox(13.5707+1.30084)x417.11752, glue set 176.43877fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
-....\TU/FandolHei(0)/m/n/16.06 算
+....\TU/YinshuiHei(0)/m/n/16.06 算
 ....\glue 0.0 plus 1.37729
-....\TU/FandolHei(0)/m/n/16.06 法
+....\TU/YinshuiHei(0)/m/n/16.06 法
 ....\glue 0.0 plus 1.37729
-....\TU/FandolHei(0)/m/n/16.06 清
+....\TU/YinshuiHei(0)/m/n/16.06 清
 ....\glue 0.0 plus 1.37729
-....\TU/FandolHei(0)/m/n/16.06 单
+....\TU/YinshuiHei(0)/m/n/16.06 单
 ....\kern -0.00017
 ....\kern 0.00017
 ....\penalty 10000
@@ -109,18 +109,18 @@ Completed box being shipped out [1]
 ...\penalty 10000
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 3.09967
+...\glue(\baselineskip) 4.72173
 ...\hbox(14.05243+6.02255)x417.11752, glue set 281.61131fill
 ....\glue(\leftskip) 54.20248
 ....\hbox(0.0+0.0)x0.0
 ....\rule(14.05243+6.02255)x0.0
-....\hbox(9.50351+2.28853)x0.0, glue set - 54.20248fil
+....\hbox(10.10576+0.97563)x0.0, glue set - 54.20248fil
 .....\glue 0.0 plus 1.0fil minus 1.0fil
-.....\hbox(9.50351+2.28853)x54.20248
+.....\hbox(10.10576+0.97563)x54.20248
 ......\special{color push  Black}
-......\TU/FandolSong(0)/m/n/12.045 算
+......\TU/YinshuiSong(0)/m/n/12.045 算
 ......\glue 0.0 plus 0.61353
-......\TU/FandolSong(0)/m/n/12.045 法
+......\TU/YinshuiSong(0)/m/n/12.045 法
 ......\kern -0.00017
 ......\kern 0.00017
 ......\penalty 10000
@@ -130,17 +130,17 @@ Completed box being shipped out [1]
 ......\kern 0.0002
 ......\glue 12.045
 ......\special{color pop}
-....\TU/FandolSong(0)/m/n/12.045 欧
+....\TU/YinshuiSong(0)/m/n/12.045 欧
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 几
+....\TU/YinshuiSong(0)/m/n/12.045 几
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 里
+....\TU/YinshuiSong(0)/m/n/12.045 里
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 得
+....\TU/YinshuiSong(0)/m/n/12.045 得
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 算
+....\TU/YinshuiSong(0)/m/n/12.045 算
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 法
+....\TU/YinshuiSong(0)/m/n/12.045 法
 ....\kern -0.00017
 ....\kern 0.00017
 ....\rule(14.05243+6.02255)x0.0
@@ -284,17 +284,17 @@ Completed box being shipped out [2]
 .........\hbox(9.59077+4.11038)x417.11752, glue set 176.94066fil
 ..........\glue(\leftskip) 0.0 plus 1.0fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolSong(0)/m/n/10.53937 第
+..........\TU/YinshuiSong(0)/m/n/10.53937 第
 ..........\glue 2.63484 plus 1.31741 minus 0.87828
 ..........\TU/texgyretermes(0)/m/n/10.53937 1
 ..........\glue 2.63484 plus 1.31741 minus 0.87828
-..........\TU/FandolSong(0)/m/n/10.53937 章
+..........\TU/YinshuiSong(0)/m/n/10.53937 章
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\glue 10.53937
-..........\TU/FandolSong(0)/m/n/10.53937 标
+..........\TU/YinshuiSong(0)/m/n/10.53937 标
 ..........\glue 0.0 plus 0.44923
-..........\TU/FandolSong(0)/m/n/10.53937 题
+..........\TU/YinshuiSong(0)/m/n/10.53937 题
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\rule(9.59077+4.11038)x0.0
@@ -317,24 +317,24 @@ Completed box being shipped out [2]
 ....\special{color pop}
 ..\glue 15.6491
 ..\glue(\lineskip) 0.0
-..\vbox(700.50723+0.0)x417.11752, glue set 528.15718fil
+..\vbox(700.50723+0.0)x417.11752, glue set 527.26292fil
 ...\write-{}
 ...\glue(\topskip) 0.0
-...\vbox(162.25615+0.0)x417.11752
+...\vbox(163.1505+0.0)x417.11752
 ....\rule(0.8+0.0)x*
 ....\kern 2.0
 ....\special{color push  Black}
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
-....\hbox(8.42447+1.86595)x417.11752
+....\hbox(9.41818+1.01578)x417.11752
 .....\hbox(0.0+0.0)x0.0
 .....\glue 0.0
-.....\vbox(8.42447+1.86595)x417.11752
-......\hbox(8.42447+1.86595)x417.11752, glue set 301.18445fil
+.....\vbox(9.41818+1.01578)x417.11752
+......\hbox(9.41818+1.01578)x417.11752, glue set 301.18445fil
 .......\hbox(0.0+0.0)x0.0
-.......\TU/FandolSong(0)/b/n/11.04124 算
+.......\TU/YinshuiSong(0)/b/n/11.04124 算
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 法
+.......\TU/YinshuiSong(0)/b/n/11.04124 法
 .......\kern -0.00017
 .......\kern 0.00017
 .......\glue 2.76031 plus 1.38016 minus 0.9201
@@ -344,17 +344,17 @@ Completed box being shipped out [2]
 .......\glue 11.04124
 .......\penalty 10000
 .......\glue 0.0
-.......\TU/FandolSong(0)/b/n/11.04124 欧
+.......\TU/YinshuiSong(0)/b/n/11.04124 欧
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 几
+.......\TU/YinshuiSong(0)/b/n/11.04124 几
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 里
+.......\TU/YinshuiSong(0)/b/n/11.04124 里
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 得
+.......\TU/YinshuiSong(0)/b/n/11.04124 得
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 算
+.......\TU/YinshuiSong(0)/b/n/11.04124 算
 .......\glue 0.0 plus 0.56093
-.......\TU/FandolSong(0)/b/n/11.04124 法
+.......\TU/YinshuiSong(0)/b/n/11.04124 法
 .......\kern -0.00017
 .......\kern 0.00017
 .......\penalty 10000
@@ -368,7 +368,7 @@ Completed box being shipped out [2]
 ....\rule(0.4+0.0)x*
 ....\kern 2.0
 ....\special{color push  Black}
-....\vbox(142.36574+0.0)x417.11752
+....\vbox(143.11655+0.0)x417.11752
 .....\write1{\@writefile{loa}{\protect \contentsline {algorithm}{\protect \numberline {1.1}{\ignorespaces 欧几里得算法}}{\thepage }{}\protected@file@percent }}
 .....\write1{\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}}
 .....\write1{\newlabel{alg:euclid}{{1.1}{\thepage }{}{algorithm.1.1}{}}}
@@ -376,7 +376,7 @@ Completed box being shipped out [2]
 .....\glue 2.2082
 .....\glue(\parskip) 0.0
 .....\glue(\parskip) 0.0
-.....\hbox(8.61217+2.26344)x406.0763, glue set 274.08922fil, shifted 11.04123
+.....\hbox(9.36298+2.26344)x406.0763, glue set 274.08922fil, shifted 11.04123
 ......\hbox(0.0+0.0)x0.0
 ......\glue 0.0
 ......\hbox(7.58534+2.26344)x35.68532
@@ -393,23 +393,23 @@ Completed box being shipped out [2]
 ........\special{color pop}
 .......\glue 5.52061
 ......\penalty 0
-......\TU/FandolSong(0)/m/n/11.04124 两
+......\TU/YinshuiSong(0)/m/n/11.04124 两
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 个
+......\TU/YinshuiSong(0)/m/n/11.04124 个
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 非
+......\TU/YinshuiSong(0)/m/n/11.04124 非
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 负
+......\TU/YinshuiSong(0)/m/n/11.04124 负
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 整
+......\TU/YinshuiSong(0)/m/n/11.04124 整
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 数
+......\TU/YinshuiSong(0)/m/n/11.04124 数
 ......\glue 2.76031 plus 1.38016 minus 0.9201
 ......\mathon
 ......\TU/XITSMath-Regular(1)/m/n/11.04124 glyph#2502
 ......\mathoff
 ......\glue 2.76031 plus 1.38016 minus 0.9201
-......\TU/FandolSong(0)/m/n/11.04124 和
+......\TU/YinshuiSong(0)/m/n/11.04124 和
 ......\glue 2.76031 plus 1.38016 minus 0.9201
 ......\mathon
 ......\TU/XITSMath-Regular(1)/m/n/11.04124 glyph#2503
@@ -421,8 +421,8 @@ Completed box being shipped out [2]
 .....\glue 0.0
 .....\glue(\parskip) 0.0
 .....\glue(\parskip) 0.0
-.....\glue(\baselineskip) 3.47801
-.....\hbox(8.61217+2.407)x406.0763, glue set 236.59668fil, shifted 11.04123
+.....\glue(\baselineskip) 2.83762
+.....\hbox(9.25256+2.407)x406.0763, glue set 236.59668fil, shifted 11.04123
 ......\hbox(0.0+0.0)x0.0
 ......\glue 0.0
 ......\hbox(7.46388+0.15456)x31.78775
@@ -443,23 +443,23 @@ Completed box being shipped out [2]
 ......\TU/XITSMath-Regular(1)/m/n/11.04124 glyph#2502
 ......\mathoff
 ......\glue 2.76031 plus 1.38016 minus 0.9201
-......\TU/FandolSong(0)/m/n/11.04124 和
+......\TU/YinshuiSong(0)/m/n/11.04124 和
 ......\glue 2.76031 plus 1.38016 minus 0.9201
 ......\mathon
 ......\TU/XITSMath-Regular(1)/m/n/11.04124 glyph#2503
 ......\mathoff
 ......\glue 2.76031 plus 1.38016 minus 0.9201
-......\TU/FandolSong(0)/m/n/11.04124 的
+......\TU/YinshuiSong(0)/m/n/11.04124 的
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 最
+......\TU/YinshuiSong(0)/m/n/11.04124 最
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 大
+......\TU/YinshuiSong(0)/m/n/11.04124 大
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 公
+......\TU/YinshuiSong(0)/m/n/11.04124 公
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 约
+......\TU/YinshuiSong(0)/m/n/11.04124 约
 ......\glue 0.0 plus 0.56093
-......\TU/FandolSong(0)/m/n/11.04124 数
+......\TU/YinshuiSong(0)/m/n/11.04124 数
 ......\glue 2.76031 plus 1.38016 minus 0.9201
 ......\mathon
 ......\hbox(7.54117+2.407)x15.94357

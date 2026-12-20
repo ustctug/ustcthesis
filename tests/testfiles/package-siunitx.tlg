@@ -44,14 +44,14 @@ Completed box being shipped out [1]
 ..\glue(\lineskip) 0.0
 ..\vbox(700.50723+0.0)x417.11752, glue set 266.73518fil
 ...\write-{}
-...\glue(\topskip) 2.629
-...\hbox(9.371+1.95128)x417.11752, glue set 389.3779fil
-....\TU/FandolSong(0)/m/n/12.045 中
+...\glue(\topskip) 1.9063
+...\hbox(10.0937+0.97563)x417.11752, glue set 389.4863fil
+....\TU/YinshuiSong(0)/m/n/12.045 中
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 文
+....\TU/YinshuiSong(0)/m/n/12.045 文
 ....\penalty 10000
-....\TU/FandolSong(0)/m/n/12.045 ：
-....\rule(0.0+0.0)x-8.39537
+....\TU/YinshuiSong(0)/m/n/12.045 ：
+....\rule(0.0+0.0)x-8.50377
 ....\kern 0.00052
 ....\kern -0.00052
 ....\kern -0.99649
@@ -61,7 +61,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 9.83676
+...\glue(\baselineskip) 10.81241
 ...\hbox(8.28696+0.26498)x417.11752, glue set 325.7759fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
@@ -196,7 +196,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 6.50363
-...\hbox(10.94557+1.97536)x417.11752, glue set 266.223fil
+...\hbox(10.94557+0.9395)x417.11752, glue set 266.223fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
@@ -220,32 +220,32 @@ Completed box being shipped out [1]
 .....\TU/XITSMath-Regular(1)/m/n/9.03375 glyph#1155
 .....\TU/XITSMath-Regular(1)/m/n/9.03375 glyph#50
 ....\mathoff
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\mathon
+....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
+....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
+....\mathoff
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\hbox(10.04553+0.9395)x12.045
+.....\TU/YinshuiSong(0)/m/n/12.045 和
+.....\kern -0.00017
+.....\kern 0.00017
+....\kern -0.00017
+....\kern 0.00017
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\mathon
+....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
+....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
+....\mathoff
 ....\kern -0.0002
 ....\kern 0.0002
-....\glue 3.01125 plus 1.50562 minus 1.00374
-....\mathon
-....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
-....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
-....\mathoff
-....\glue 3.01125 plus 1.50562 minus 1.00374
-....\hbox(9.10602+1.97536)x12.045
-.....\TU/FandolSong(0)/m/n/12.045 和
-.....\kern -0.00017
-.....\kern 0.00017
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
-....\mathon
-....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
-....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
-....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.99362
-...\hbox(9.10602+1.97536)x417.11752, glue set 332.8025fil
+...\glue(\baselineskip) 9.08997
+...\hbox(10.04553+1.69833)x417.11752, glue set 332.8025fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
@@ -258,8 +258,8 @@ Completed box being shipped out [1]
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
 ....\glue 3.01125 plus 1.50562 minus 1.00374
-....\hbox(9.10602+1.97536)x12.045
-.....\TU/FandolSong(0)/m/n/12.045 和
+....\hbox(10.04553+0.9395)x12.045
+.....\TU/YinshuiSong(0)/m/n/12.045 和
 .....\kern -0.00017
 .....\kern 0.00017
 ....\kern -0.00017
@@ -269,13 +269,15 @@ Completed box being shipped out [1]
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#52
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.99362
-...\hbox(9.10602+1.97536)x417.11752, glue set 291.30318fil
+...\glue(\baselineskip) 8.33113
+...\hbox(10.04553+0.9395)x417.11752, glue set 291.30318fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
@@ -289,8 +291,8 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
 ....\glue 3.01125 plus 1.50562 minus 1.00374
-....\hbox(9.10602+1.97536)x12.045
-.....\TU/FandolSong(0)/m/n/12.045 和
+....\hbox(10.04553+0.9395)x12.045
+.....\TU/YinshuiSong(0)/m/n/12.045 和
 .....\kern -0.00017
 .....\kern 0.00017
 ....\kern -0.00017
@@ -307,13 +309,15 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.99362
-...\hbox(9.10602+1.97536)x417.11752, glue set 243.45226fil
+...\glue(\baselineskip) 9.08997
+...\hbox(10.04553+1.69833)x417.11752, glue set 243.45226fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
@@ -340,8 +344,8 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
 ....\glue 3.01125 plus 1.50562 minus 1.00374
-....\hbox(9.10602+1.97536)x12.045
-.....\TU/FandolSong(0)/m/n/12.045 和
+....\hbox(10.04553+0.9395)x12.045
+.....\TU/YinshuiSong(0)/m/n/12.045 和
 .....\kern -0.00017
 .....\kern 0.00017
 ....\kern -0.00017
@@ -358,32 +362,36 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 9.95721
+...\glue(\baselineskip) 10.23424
 ...\hbox(8.14243+0.16862)x417.11752, glue set 356.8925fil
 ....\hbox(0.0+0.0)x24.09
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
-....\hbox(8.04607+0.0)x12.045
+....\hbox(5.7575+0.0)x12.045
 .....\penalty 0
-.....\TU/FandolSong(0)/m/n/12.045 ～
-.....\rule(0.0+0.0)x-3.34851
-.....\kern 0.0002
-.....\kern -0.0002
+.....\TU/YinshuiSong(0)/m/n/12.045 ～
+.....\rule(0.0+0.0)x-0.60225
+.....\kern -0.60225
+.....\kern 0.60225
 .....\kern -0.99753
 .....\kern 0.99753
-.....\glue 3.34851
+.....\glue 0.60225
 .....\penalty 0
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -401,15 +409,15 @@ Completed box being shipped out [1]
 .....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#144
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#43
 ....\mathoff
-....\hbox(8.04607+0.0)x12.045
+....\hbox(5.7575+0.0)x12.045
 .....\penalty 0
-.....\TU/FandolSong(0)/m/n/12.045 ～
-.....\rule(0.0+0.0)x-3.34851
-.....\kern 0.0002
-.....\kern -0.0002
+.....\TU/YinshuiSong(0)/m/n/12.045 ～
+.....\rule(0.0+0.0)x-0.60225
+.....\kern -0.60225
+.....\kern 0.60225
 .....\kern -0.99753
 .....\kern 0.99753
-.....\glue 3.34851
+.....\glue 0.60225
 .....\penalty 0
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
@@ -420,6 +428,8 @@ Completed box being shipped out [1]
 .....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#144
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#43
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -592,8 +602,6 @@ Completed box being shipped out [1]
 .....\TU/XITSMath-Regular(1)/m/n/9.03375 glyph#1155
 .....\TU/XITSMath-Regular(1)/m/n/9.03375 glyph#50
 ....\mathoff
-....\kern -0.0002
-....\kern 0.0002
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\mathon
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#50
@@ -611,6 +619,8 @@ Completed box being shipped out [1]
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -641,6 +651,8 @@ Completed box being shipped out [1]
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#52
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -679,6 +691,8 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -730,6 +744,8 @@ Completed box being shipped out [1]
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#76
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -754,6 +770,8 @@ Completed box being shipped out [1]
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#51
 ....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#49
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -788,6 +806,8 @@ Completed box being shipped out [1]
 .....\TU/XITSMath-Regular(1)/m/n/12.045 glyph#144
 .....\TU/texgyretermes(0)/m/n/12.045 glyph#43
 ....\mathoff
+....\kern -0.0002
+....\kern 0.0002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0

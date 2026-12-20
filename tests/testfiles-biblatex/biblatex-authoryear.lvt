@@ -1,5 +1,5 @@
 \input{regression-test}
-\documentclass[degree=doctor, fontset=fandol]{ustcthesis}
+\documentclass[degree=doctor, fontset=yinshui]{ustcthesis}
 
 \usepackage[style=ustcthesis-authoryear]{biblatex}
 \addbibresource{references.bib}

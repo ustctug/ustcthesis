@@ -7,12 +7,12 @@ FALSE
 ============================================================
 第1章
 Package fontspec Info: 
-(fontspec)             Font family 'FandolHei(0)' created for font 'FandolHei' with options [Extension={.otf},UprightFont={*-Regular},BoldFont={*-Bold}].
+(fontspec)             Font family 'YinshuiHei(0)' created for font 'YinshuiHei' with options [Extension={.ttf},UprightFont={*-Regular},BoldFont={*-Bold}].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS series/shapes:
 (fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[FandolHei-Regular.otf]/OT:language=dflt;"
-(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[FandolHei-Bold.otf]/OT:language=dflt;"
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[YinshuiHei-Regular.ttf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[YinshuiHei-Bold.ttf]/OT:script=latn;language=dflt;"
 Completed box being shipped out [1]
 \vbox(722.98453+0.0)x435.04271
 .\hbox(0.0+0.0)x0.0
@@ -35,7 +35,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 15.6491
 ..\glue(\lineskip) 0.0
-..\vbox(700.50723+0.0)x417.11752, glue set 619.19846fil
+..\vbox(700.50723+0.0)x417.11752, glue set 620.39076fil
 ...\write-{}
 ...\write-{}
 ...\write1{\pp@pagectr{footnote}{1}{\theabspage }{\thepage }}
@@ -49,20 +49,20 @@ Completed box being shipped out [1]
 ...\glue 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.30301
-...\hbox(12.57498+2.8426)x417.11752, glue set 159.47942fil
+...\glue(\baselineskip) 7.16275
+...\hbox(13.71524+1.30084)x417.11752, glue set 159.47942fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
-....\TU/FandolHei(0)/m/n/16.06 第
+....\TU/YinshuiHei(0)/m/n/16.06 第
 ....\glue 4.46468 plus 2.23233 minus 1.48822
 ....\TU/texgyreheros(0)/m/n/16.06 1
 ....\glue 4.46468 plus 2.23233 minus 1.48822
-....\TU/FandolHei(0)/m/n/16.06 章
+....\TU/YinshuiHei(0)/m/n/16.06 章
 ....\kern -0.00017
 ....\kern 0.00017
 ....\glue 16.06
-....\TU/FandolHei(0)/m/n/16.06 测
+....\TU/YinshuiHei(0)/m/n/16.06 测
 ....\glue 0.0 plus 1.37729
-....\TU/FandolHei(0)/m/n/16.06 试
+....\TU/YinshuiHei(0)/m/n/16.06 试
 ....\kern -0.00017
 ....\kern 0.00017
 ....\penalty 10000
@@ -72,29 +72,29 @@ Completed box being shipped out [1]
 ...\glue 19.07124
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 7.87343
-...\hbox(9.35896+2.19217)x417.11752, glue set 316.46951fil
+...\glue(\baselineskip) 8.64432
+...\hbox(10.12984+0.99973)x417.11752, glue set 316.867fil
 ....\hbox(0.0+0.0)x0.0
-....\TU/FandolSong(0)/m/n/12.045 电
+....\TU/YinshuiSong(0)/m/n/12.045 电
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 子
+....\TU/YinshuiSong(0)/m/n/12.045 子
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 版
+....\TU/YinshuiSong(0)/m/n/12.045 版
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 为
+....\TU/YinshuiSong(0)/m/n/12.045 为
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 单
+....\TU/YinshuiSong(0)/m/n/12.045 单
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 面
+....\TU/YinshuiSong(0)/m/n/12.045 面
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 排
+....\TU/YinshuiSong(0)/m/n/12.045 排
 ....\glue 0.0 plus 0.61353
-....\TU/FandolSong(0)/m/n/12.045 版
+....\TU/YinshuiSong(0)/m/n/12.045 版
 ....\penalty 10000
-....\TU/FandolSong(0)/m/n/12.045 。
-....\rule(0.0+0.0)x-7.75697
-....\kern 0.00047
-....\kern -0.00047
+....\TU/YinshuiSong(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-8.15446
+....\kern 0.0005
+....\kern -0.0005
 ....\kern -0.18753
 ....\kern 0.18753
 ....\penalty 10000

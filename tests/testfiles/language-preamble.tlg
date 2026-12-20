@@ -5,12 +5,12 @@ BIBNAME: Bibliography
 APPENDIX: Appendix
 Chapter 1
 Package fontspec Info: 
-(fontspec)             Font family 'FandolHei(0)' created for font 'FandolHei' with options [Extension={.otf},UprightFont={*-Regular},BoldFont={*-Bold}].
+(fontspec)             Font family 'YinshuiHei(0)' created for font 'YinshuiHei' with options [Extension={.ttf},UprightFont={*-Regular},BoldFont={*-Bold}].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS series/shapes:
 (fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[FandolHei-Regular.otf]/OT:language=dflt;"
-(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[FandolHei-Bold.otf]/OT:language=dflt;"
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"[YinshuiHei-Regular.ttf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"[YinshuiHei-Bold.ttf]/OT:script=latn;language=dflt;"
 Completed box being shipped out [1]
 \vbox(722.98453+3.5232)x435.04271
 .\hbox(0.0+0.0)x0.0
@@ -46,33 +46,33 @@ Completed box being shipped out [1]
 .........\hbox(8.22066+3.5232)x417.11752, glue set 145.3226fil
 ..........\glue(\leftskip) 0.0 plus 1.0fil
 ..........\hbox(0.0+0.0)x0.0
-..........\TU/FandolSong(0)/m/n/9.03374 中
+..........\TU/YinshuiSong(0)/m/n/9.03374 中
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 国
+..........\TU/YinshuiSong(0)/m/n/9.03374 国
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 科
+..........\TU/YinshuiSong(0)/m/n/9.03374 科
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 学
+..........\TU/YinshuiSong(0)/m/n/9.03374 学
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 技
+..........\TU/YinshuiSong(0)/m/n/9.03374 技
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 术
+..........\TU/YinshuiSong(0)/m/n/9.03374 术
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 大
+..........\TU/YinshuiSong(0)/m/n/9.03374 大
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 学
+..........\TU/YinshuiSong(0)/m/n/9.03374 学
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 本
+..........\TU/YinshuiSong(0)/m/n/9.03374 本
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 科
+..........\TU/YinshuiSong(0)/m/n/9.03374 科
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 毕
+..........\TU/YinshuiSong(0)/m/n/9.03374 毕
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 业
+..........\TU/YinshuiSong(0)/m/n/9.03374 业
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 论
+..........\TU/YinshuiSong(0)/m/n/9.03374 论
 ..........\glue 0.0 plus 0.24089
-..........\TU/FandolSong(0)/m/n/9.03374 文
+..........\TU/YinshuiSong(0)/m/n/9.03374 文
 ..........\kern -0.00017
 ..........\kern 0.00017
 ..........\rule(8.22066+3.5232)x0.0

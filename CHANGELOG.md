@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- 添加饮水字库（Yinshui）支持，新增 `fontset=yinshui` 和 `cjk-font=yinshui` 选项。
+
 ### Fixed
 
 - 修正新版 macOS 下 LuaLaTeX 找不到已下载的楷体和仿宋的问题（[#516](https://github.com/ustctug/ustcthesis/issues/516)）。

@@ -132,7 +132,7 @@
         \l__ustc_degree_hook_tl
       } ,
     fontset .choices:nn =
-      { auto , windows , mac , ubuntu , fandol , none }
+      { auto , windows , mac , ubuntu , yinshui , fandol , none }
       { \str_set:Nn \l__ustc_fontset_str {#1} } ,
     output .choice: ,
     output / print .code:n =
@@ -163,7 +163,7 @@
         \l__ustc_font_hook_tl
       } ,
     cjk-font .choices:nn =
-      { auto , windows , mac , noto , fandol , none }
+      { auto , windows , mac , noto , yinshui , fandol , none }
       {
         \str_set:Nn \l__ustc_cjk_font_str {#1}
         \l__ustc_cjk_font_hook_tl
@@ -579,7 +579,12 @@
           {
             \__ustc_if_platform_mac:TF
               { \str_set:Nn \l__ustc_fontset_str { mac } }
-              { \str_set:Nn \l__ustc_fontset_str { fandol } }
+              {
+                % TeX Live 2026 起不再发行 Fandol，改用饮水字体。
+                \fontspec_font_if_exist:nTF { YinshuiSong-Regular.ttf }
+                  { \str_set:Nn \l__ustc_fontset_str { yinshui } }
+                  { \str_set:Nn \l__ustc_fontset_str { fandol } }
+              }
           }
       }
   }
@@ -778,6 +783,7 @@
         { windows } { \ustcsetup { cjk-font = windows } }
         { mac }     { \ustcsetup { cjk-font = mac } }
         { ubuntu }  { \ustcsetup { cjk-font = noto } }
+        { yinshui } { \ustcsetup { cjk-font = yinshui } }
         { fandol }  { \ustcsetup { cjk-font = fandol } }
       }
   }
@@ -923,17 +929,31 @@
 
 % 思源字体。
 % 注意 Noto CJK 的 regular 字重名字不带“Regular”。
+% TeX Live 2026 起不再发行 Fandol，楷体与仿宋优先使用饮水字体。
 \cs_new:Npn \__ustc_set_cjk_font_noto:
   {
     \defaultCJKfontfeatures { }
-    \setCJKmainfont { Noto~ Serif~ CJK~ SC }
-      [
-        UprightFont    = *~ Light ,
-        BoldFont       = *~ Bold ,
-        ItalicFont     = FandolKai-Regular ,
-        ItalicFeatures = { Extension = .otf } ,
-        Script         = CJK ,
-      ]
+    \fontspec_font_if_exist:nTF { YinshuiWenKai-Regular.ttf }
+      {
+        \setCJKmainfont { Noto~ Serif~ CJK~ SC }
+          [
+            UprightFont    = *~ Light ,
+            BoldFont       = *~ Bold ,
+            ItalicFont     = YinshuiWenKai-Regular ,
+            ItalicFeatures = { Extension = .ttf } ,
+            Script         = CJK ,
+          ]
+      }
+      {
+        \setCJKmainfont { Noto~ Serif~ CJK~ SC }
+          [
+            UprightFont    = *~ Light ,
+            BoldFont       = *~ Bold ,
+            ItalicFont     = FandolKai-Regular ,
+            ItalicFeatures = { Extension = .otf } ,
+            Script         = CJK ,
+          ]
+      }
     \setCJKsansfont { Noto~ Sans~ CJK~ SC }
       [
         BoldFont       = *~ Medium ,
@@ -951,14 +971,76 @@
         BoldFont       = *~ Medium ,
         Script         = CJK ,
       ]
-    \setCJKfamilyfont { zhfs } { FandolFang }
+    \fontspec_font_if_exist:nTF { YinshuiWenKai-Regular.ttf }
+      {
+        \setCJKfamilyfont { zhfs } { YinshuiZhuqueFang }
+          [
+            Extension      = .ttf ,
+            UprightFont    = *-Regular ,
+          ]
+        \setCJKfamilyfont { zhkai } { YinshuiWenKai }
+          [
+            Extension      = .ttf ,
+            UprightFont    = *-Regular ,
+          ]
+      }
+      {
+        \setCJKfamilyfont { zhfs } { FandolFang }
+          [
+            Extension      = .otf ,
+            UprightFont    = *-Regular ,
+          ]
+        \setCJKfamilyfont { zhkai } { FandolKai }
+          [
+            Extension      = .otf ,
+            UprightFont    = *-Regular ,
+          ]
+      }
+  }
+
+% 饮水字体。
+\cs_new:Npn \__ustc_set_cjk_font_yinshui:
+  {
+    \defaultCJKfontfeatures { }
+    \setCJKmainfont { YinshuiSong }
       [
-        Extension      = .otf ,
+        Extension      = .ttf ,
+        UprightFont    = *-Regular ,
+        BoldFont       = *-Bold ,
+        ItalicFont     = YinshuiWenKai-Regular ,
+        ItalicFeatures = { Extension = .ttf } ,
+      ]
+    \setCJKsansfont { YinshuiHei }
+      [
+        Extension      = .ttf ,
+        UprightFont    = *-Regular ,
+        BoldFont       = *-Bold ,
+      ]
+    \setCJKmonofont { YinshuiZhuqueFang }
+      [
+        Extension      = .ttf ,
         UprightFont    = *-Regular ,
       ]
-    \setCJKfamilyfont { zhkai } { FandolKai }
+    \setCJKfamilyfont { zhsong } { YinshuiSong }
       [
-        Extension      = .otf ,
+        Extension      = .ttf ,
+        UprightFont    = *-Regular ,
+        BoldFont       = *-Bold ,
+      ]
+    \setCJKfamilyfont { zhhei } { YinshuiHei }
+      [
+        Extension      = .ttf ,
+        UprightFont    = *-Regular ,
+        BoldFont       = *-Bold ,
+      ]
+    \setCJKfamilyfont { zhfs } { YinshuiZhuqueFang }
+      [
+        Extension      = .ttf ,
+        UprightFont    = *-Regular ,
+      ]
+    \setCJKfamilyfont { zhkai } { YinshuiWenKai }
+      [
+        Extension      = .ttf ,
         UprightFont    = *-Regular ,
       ]
   }
